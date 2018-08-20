@@ -7,3 +7,4 @@ Navigate to the video on Facebook and click the Embed link:
 
 Copy the entire code in the text box:
 
+![](https://github.com/achauvet/FTRtimeline.github.io/blob/master/wiki_images/embed_code.PNG)
